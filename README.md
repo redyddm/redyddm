@@ -4,7 +4,7 @@
 
 ### 👋 Hi there, I am Redouane!
 
-I am a **Master 2 Student in AI Engineering** at **University Paris 8**. I am interested in **Data Science** and currently exploring the intersection of **AI** and **Satellite Imagery**.
+I am interested in **Data Science** and currently exploring the intersection of **AI** and **Satellite Imagery**.
 
 ---
 
